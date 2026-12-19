@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19 01:50",
+ "updatedAt": "2026-12-19 22:34",
  "mode": "static",
  "keepMonths": 3,
  "keepFrom": "2026-09-04",
@@ -12,72 +12,72 @@
   {
    "code": "USD",
    "label": "美元USD",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "HKD",
    "label": "港幣HKD",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "GBP",
    "label": "英鎊GBP",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "JPY",
    "label": "日圓JPY",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "AUD",
    "label": "澳幣AUD",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "CAD",
    "label": "加拿大幣CAD",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "SGD",
    "label": "新加坡幣SGD",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "ZAR",
    "label": "南非幣ZAR",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "SEK",
    "label": "瑞典幣SEK",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "CHF",
    "label": "瑞士法郎CHF",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "THB",
    "label": "泰銖THB",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "NZD",
    "label": "紐西蘭幣NZD",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "EUR",
    "label": "歐元EUR",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   },
   {
    "code": "CNY",
    "label": "人民幣CNY",
-   "coveredThrough": "2026-12-18"
+   "coveredThrough": "2026-12-19"
   }
  ]
 }
