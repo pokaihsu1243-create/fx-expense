@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25 23:56",
+ "updatedAt": "2026-12-26 02:55",
  "mode": "static",
  "keepMonths": 3,
- "keepFrom": "2026-09-10",
+ "keepFrom": "2026-09-11",
  "categories": {
   "LastBusinessDayRate": "營業日最後一次匯率(約16:00)",
   "FinalBusinessHourRate": "營業時間最後一次匯率(約15:30)",
